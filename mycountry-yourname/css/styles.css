@@ -212,7 +212,7 @@ nav.container {
     border-radius: 10px;
 }
 
-/* --- Gallery Page (gallery.html) --- */
+/* gallery.html */
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -248,7 +248,7 @@ nav.container {
     color: var(--primary-color);
 }
 
-/* --- Contact Page (contact.html) --- */
+/* contact.html */
 .contact-container {
     display: flex;
     gap: 2rem;
@@ -280,7 +280,7 @@ nav.container {
     width: fit-content;
 }
 
-/* --- 4. Footer --- */
+/* Footer */
 footer {
     background: var(--dark-color);
     color: var(--white-color);
@@ -289,7 +289,7 @@ footer {
     margin-top: 4rem;
 }
 
-/* --- Animations --- */
+/* Animations */
 .fade-in {
     animation: fadeIn 1.2s ease-in-out forwards;
     opacity: 0;
